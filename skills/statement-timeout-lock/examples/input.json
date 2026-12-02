@@ -1,0 +1,5 @@
+{
+  "spec": "budget statement timeout 1500",
+  "anchor": "statement timeout",
+  "draft": "Set the statement timeout to 1500."
+}
